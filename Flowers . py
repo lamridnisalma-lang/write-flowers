@@ -1,0 +1,29 @@
+import turtle
+
+t = turtle.Turtle()
+t.speed(0)
+screen = turtle.Screen()
+screen.bgcolor("white")
+
+def draw_flower(x, y):
+    t.penup()
+    t.goto(x, y)
+    t.pendown()
+    t.color("pink")
+    for i in range(6):
+        t.circle(30)
+        t.left(60)
+    t.penup()
+    t.goto(x, y - 10)
+    t.pendown()
+    t.color("yellow")
+    t.begin_fill()
+    t.circle(15)
+    t.end_fill()
+
+draw_flower(-100, 0)
+draw_flower(0, 50)
+draw_flower(100, 0)
+
+t.hideturtle()
+turtle.done()
